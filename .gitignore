@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# rebuilt by `python -m poe.sql_demo` (35 MB)
+outputs/poe.sqlite
